@@ -1,0 +1,28 @@
+name: youtube_shorts_production
+title: YouTube Shorts Production
+description: Produce a DoyanBelajar, BlockTruth or Paloetive YouTube Short or long-form video from storyboard to verified published artifact using real subject footage and Gemini dubbing.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window no YouTube slot is held or delayed for Gemini quota while another key family remains unprobed or available and a queue is reported blocked only after all 15 keys return HTTP 429, no marginal-class gate failure is escalated to the user for permission while every hard defect still holds, every new dub records a per-take tone filter pass in its build note, and no newly aired video draws a user tone complaint, with PARENT_VERIFY and the real subject gate still passing on every published video.
+    window_days: 14
+  needs_review: false
+  evidence_handles:
+  - message:assistant-msg-3ba8c569-9b42-1895-a582-0d27761be6e3
+  - message:9f659a2c-d83f-4e03-97ed-4e4c41154e2a
+  - message:assistant-msg-01a26ccd-ebcc-7bee-9af4-3c23cc4d9717
+  - message:assistant-msg-070edff8-a274-7f8b-7a4c-d52c82b54ecc
+  - message:d0d11e68-1363-4943-ab01-0fed7fb0744e
+  - message:56015c07-8bfd-4945-96e9-0d4dd62abad2
+  - message:fb1ad4ed-5932-42df-b3f5-48b4064ff1b1
+  - ~/workspace/custom-skills/youtube_shorts_production/SKILL.md
+  - ~/MEMORY.md
+  - ~/TOOLS.md
+  rationale: The merged youtube_shorts_production skill published 2026-12-12 is inside its measurement window, but three of its instructions were falsified by later evidence in this window and now contradict standing rules, so keeping them until 2026-12-26 preserves harmful guidance rather than measuring the merge. First, the skill defines the Gemini pool as five doyanbelajar keys and says report when all five are exhausted, while on 2026-12-13 morning slot builds looped inside the exhausted doyanbelajar family and left Paloetive and BlockTruth videos without audio (message:assistant-msg-3ba8c569-9b42-1895-a582-0d27761be6e3) until the user pointed out there are 15 keys (message:9f659a2c-d83f-4e03-97ed-4e4c41154e2a) and probing proved 15 keys in three families with quota separate per family (message:assistant-msg-01a26ccd-ebcc-7bee-9af4-3c23cc4d9717, ~/TOOLS.md). Second, the skill says hold and escalate a bucket ratio failure to the user, while six parent-verified videos were held for marginal sub-checks (message:assistant-msg-070edff8-a274-7f8b-7a4c-d52c82b54ecc) and the user ordered the automation to decide itself (message:d0d11e68-1363-4943-ab01-0fed7fb0744e), a rule now in ~/MEMORY.md. Third, the skill gates words and tempo only, while the user caught uploaded Achird tone drift on 2026-12-13 (message:56015c07-8bfd-4945-96e9-0d4dd62abad2), kept Achird after single-take samples (message:fb1ad4ed-5932-42df-b3f5-48b4064ff1b1), and the fix is a per-take tone filter against the approved reference. This single update corrects only those three stale instructions in the managed skill and preserves the merged storyboard, subject gate, PARENT_VERIFY, thumbnail and publish method unchanged. The 120 terminal tool failures are diffuse exec, browser and edit failures with no single missing instruction, the failed cron runs trace to the same quota and login causes, the deterministic handoff suppression candidates are loop cadence rather than skill addressable, and 9 active learned skills sit below the consolidation trigger, so no other proposal is made.
+  review_after: 2026-12-27T06:34:17.832815+00:00
+  reviewed_at: 2026-12-13T06:34:17.832815+00:00
+  run_id: sirun_202bd5ac4e8643559f921d7a692e4d98
