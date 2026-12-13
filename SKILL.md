@@ -40,11 +40,12 @@
 
 - Write the narration in everyday conversational Indonesian that is warm and friendly like people talking, keep the facts accurate, and apply this language rule to YouTube only.
 
-- Dub every video with Google Gemini TTS with model gemini-2.5-flash-preview-tts through generativelanguage.googleapis.com generateContent with responseModalities AUDIO, following the pattern of ~/workspace/doyanbelajar/kurma-video/gemini_tts.py, with no temperature parameter.
+- Dub per channel — voices are locked per channel and NOT interchangeable: DoyanBelajar and BlockTruth use Google Gemini TTS (model gemini-2.5-flash-preview-tts through generativelanguage.googleapis.com generateContent with responseModalities AUDIO, pattern of ~/workspace/doyanbelajar/kurma-video/gemini_tts.py, no temperature parameter); Paloetive uses the system TTS below.
 
-- Use Achird for DoyanBelajar, Puck for Paloetive and Fenrir for BlockTruth, and for DoyanBelajar prepend the style text in ~/workspace/doyanbelajar/gemini-sample/style.txt verbatim before the narration text.
+- Use Achird for DoyanBelajar and Fenrir for BlockTruth. For DoyanBelajar prepend the style text in ~/workspace/doyanbelajar/gemini-sample/style.txt verbatim before the narration text.
+- **Paloetive does NOT use Gemini** (lugas order 13 Dec 2026): dub Paloetive with Considerate Bell, system TTS avocado_v2:vg_id_f32 through /opt/hatch/bin/tts with --language id, speed 100, no atempo, loudnorm −16 LUFS. Gemini Puck for Paloetive is dormant — do not use it until lugas orders it back. The Belajar Blockchain series (BlockTruth playlist) also stays on Considerate Bell, identical to its aired episodes.
 
-- Never use the gemini-3.8-flash-tts model for dubbing because it reads the style prompt aloud, and never use Considerate Bell, ElevenLabs, Helio, Ardi or any other retired voice, and re-dub an older voice build before it airs.
+- Never use the gemini-3.8-flash-tts model for dubbing because it reads the style prompt aloud. For DoyanBelajar and BlockTruth never use ElevenLabs, Helio, Ardi or Considerate Bell (retired for those two channels); Considerate Bell remains the active voice for Paloetive and Belajar Blockchain only. Re-dub an older voice build before it airs.
 
 - Treat the Gemini keys as a pool of 15 registered connectors in three families, custom.google-gemini-doyanbelajar-1 to -5, custom.google-gemini-blocktruth-1 to -5 and custom.google-gemini-paloetive-1 to -5, with quota separate per family, and prove the pool size and key state by probing the registered connectors, never from a folder listing and never from one family alone.
 
@@ -120,7 +121,7 @@
 
 - Check the previous slot Short after a new Short uploads and delete it at once when it has fewer than 20 views for DoyanBelajar or fewer than 50 views for BlockTruth or Paloetive, and never delete a long form video under this rule.
 
-- Verify the finished published artifact against its production checklist before you report it done, and confirm the voice is the channel Gemini voice.
+- Verify the finished published artifact against its production checklist before you report it done, and confirm the voice is the channel's locked voice (Achird / Fenrir / Considerate Bell as above).
 
 ## Available connectors
 
